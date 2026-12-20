@@ -1,0 +1,5 @@
+flowchart LR
+  User["Developer"] --> Panel["Local Panel / Skill"]
+  Panel --> Src["src/codex_harness_free_model_router"]
+  Src --> Runtime["runtime/test_availability.sh"]
+  Runtime --> Routes["Configured Free / Paid Endpoints"]
